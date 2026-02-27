@@ -1,0 +1,14 @@
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\bin\Debug\net10.0\MainApp.exe
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\bin\Debug\net10.0\MainApp.deps.json
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\bin\Debug\net10.0\MainApp.runtimeconfig.json
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\bin\Debug\net10.0\MainApp.dll
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\bin\Debug\net10.0\MainApp.pdb
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\obj\Debug\net10.0\MainApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\obj\Debug\net10.0\MainApp.AssemblyInfoInputs.cache
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\obj\Debug\net10.0\MainApp.AssemblyInfo.cs
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\obj\Debug\net10.0\MainApp.csproj.CoreCompileInputs.cache
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\obj\Debug\net10.0\MainApp.dll
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\obj\Debug\net10.0\refint\MainApp.dll
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\obj\Debug\net10.0\MainApp.pdb
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\obj\Debug\net10.0\MainApp.genruntimeconfig.cache
+D:\2025-2026\Softclub\KursiCsharp\2-ум МОҲ\Home Task\WEEK4\H_T_D_1\MainApp\obj\Debug\net10.0\ref\MainApp.dll
